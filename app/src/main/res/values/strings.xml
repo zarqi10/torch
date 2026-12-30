@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TouchBridge</string>
+    <string name="accessibility_service_label">TouchBridge Input Service</string>
+    <string name="accessibility_service_description">Translates connected Bluetooth gamepad inputs into touchscreen gestures for selected games using your local profiles. TouchBridge never collects credentials, screenshots, or personal data.</string>
+    <string name="fgs_channel_name">TouchBridge Mapping Session</string>
+    <string name="fgs_channel_desc">Keeps controller mapping and floating overlay active while gaming.</string>
+</resources>
